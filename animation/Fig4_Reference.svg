@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180mm" height="117mm" viewBox="0 0 900 585" role="img" aria-labelledby="title description">
+<title id="title">Proposed gas-phase-mediated hydrogen transfer</title>
+<desc id="description">A single sealed quartz capsule contains a Zr-2.5Nb donor and physically separate yttrium chunks. Numbered annotations show five potentially coupled processes: dissolved hydrogen in the donor, diffusion and recombinative desorption, proposed gas-phase molecular hydrogen transfer, dissociation at the getter surface and hydrogen uptake. The gas-phase intermediate and individual reaction steps were not directly observed. Marker counts and arrow paths are schematic.</desc>
+<style>
+text {font-family: 'DejaVu Sans',sans-serif; fill:#171717}
+.label {font-size:18px}
+.material {font-weight:700}
+.key {font-size:16px}
+.leader {stroke:#606060;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.transport {fill:none;stroke:#527c98;stroke-width:2.3;stroke-linecap:round;marker-end:url(#local-arrow)}
+.net {stroke-width:2.7;marker-end:url(#arrow)}
+.step circle {fill:white;stroke:#424242;stroke-width:1.1}
+.step text {font-size:12px;font-weight:700;text-anchor:middle}
+</style>
+<defs>
+<path xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="chunk" d="M-13 0 -7 -8 4 -9 12 -4 14 3 5 9 -8 7Z"/>
+<g xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="capsule">
+      <rect x="-325" y="-95" width="650" height="190" rx="95" fill="#ededed" stroke="#ccc" stroke-width="2.5"/>
+      <rect x="-318" y="-89" width="636" height="178" rx="89" fill="none" stroke="#d9d9d9" stroke-width="1.5"/>
+      <g fill="none" stroke="#c9c9c9" stroke-width="1.35">
+        <ellipse cx="-236" cy="0" rx="34" ry="89"/>
+        <ellipse cx="236" cy="0" rx="34" ry="89"/>
+        <path d="M-243 -88 C-291 -80 -316 -43 -316 0S-291 80 -243 88 M243 -88 C291 -80 316 -43 316 0S291 80 243 88" stroke="#d5d5d5"/>
+      </g>
+      <g stroke="#414141" stroke-width="1.55" stroke-linejoin="round">
+        <path d="M-193 41 -56 41 -40 10 -40 23 -56 54 -193 54Z" fill="#818181"/>
+        <path d="M-193 41 -56 41 -40 10 -177 10Z" fill="#a5a5a5"/>
+        <path d="M-56 41V54" fill="none"/>
+      </g>
+      <g fill="#3c3c3c" stroke="#303030" stroke-width="1.1" stroke-linejoin="round">
+        <use xlink:href="#chunk" x="87" y="38" transform="rotate(14 87 38)"/>
+        <use xlink:href="#chunk" x="112" y="43" transform="rotate(-14 112 43)"/>
+        <use xlink:href="#chunk" x="109" y="24" transform="rotate(26 109 24)"/>
+        <use xlink:href="#chunk" x="137" y="32" transform="rotate(-26 137 32)"/>
+        <use xlink:href="#chunk" x="148" y="49" transform="rotate(20 148 49)"/>
+        <use xlink:href="#chunk" x="170" y="34" transform="rotate(37 170 34)"/>
+        <path d="m78 35 10 -3 8 4 -6 5 -9 0Z m22 -13 8 -4 9 5 -8 4Z m27 7 9 -4 10 5 -8 5Z m33 4 8 -5 9 4 -8 5Z" fill="#555" stroke="none"/>
+      </g>
+    </g>
+<circle xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="H" r="6.4" fill="#527c98"/>
+<g xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="H2">
+      <path d="M-10.25 0H10.25" stroke="#527c98" stroke-width="3.1"/>
+      <use xlink:href="#H" x="-10.25" y="0"/>
+      <use xlink:href="#H" x="10.25" y="0"/>
+      <path d="M-3.25 0H3.25" stroke="#527c98" stroke-width="2.5"/>
+    </g>
+<marker xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="arrow" markerWidth="12" markerHeight="12" refX="11.8" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 12 6 0 12Z" fill="#527c98"/>
+    </marker>
+<marker xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="local-arrow" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 9 4.5 0 9Z" fill="#527c98"/>
+    </marker>
+</defs>
+<rect width="900" height="585" fill="#fff"/>
+<g id="capsule-and-pathway" transform="translate(450 254) scale(1.18) rotate(29)">
+  <use xlink:href="#capsule" x="0" y="0"/>
+  <g id="hydrogen-in-donor">
+    <use xlink:href="#H" x="-174" y="32"/> <use xlink:href="#H" x="-152" y="23"/> <use xlink:href="#H" x="-126" y="33"/> <use xlink:href="#H" x="-83" y="32"/>
+    <g class="step" transform="translate(-199 27) rotate(-29)"><circle r="9.5"/><text y="4.4">1</text></g>
+  </g>
+  <g id="diffusion-and-desorption">
+    <path class="transport" d="M-119 27 Q-110 24 -104 15 Q-99 24 -90 27" style="marker-end:none"/>
+    <path class="transport" d="M-104 15 V1"/>
+    <use xlink:href="#H2" x="-104" y="-10"/>
+    <g class="step" transform="translate(-112 -29) rotate(-29)"><circle r="9.5"/><text y="4.4">2</text></g>
+  </g>
+  <g id="gas-transfer">
+    <use xlink:href="#H2" x="-49" y="-54"/> <use xlink:href="#H2" x="21" y="-14"/>
+    <path class="transport net" d="M-72 -16 Q-14 -47 80 -37"/>
+    <g class="step" transform="translate(3 -58) rotate(-29)"><circle r="9.5"/><text y="4.4">3</text></g>
+  </g>
+  <g id="getter-dissociation">
+    <use xlink:href="#H2" x="109" y="-34"/>
+    <path class="transport" d="M109 -23 V7"/>
+    <use xlink:href="#H" x="96" y="13"/> <use xlink:href="#H" x="122" y="16"/>
+    <g class="step" transform="translate(132 -17) rotate(-29)"><circle r="9.5"/><text y="4.4">4</text></g>
+  </g>
+  <g id="getter-uptake">
+    <use xlink:href="#H" x="0" y="0" transform="translate(137 32) scale(0.46)"/> <use xlink:href="#H" x="0" y="0" transform="translate(148 49) scale(0.46)"/> <use xlink:href="#H" x="0" y="0" transform="translate(170 34) scale(0.46)"/>
+    <g class="step" transform="translate(175 59) rotate(-29)"><circle r="9.5"/><text y="4.4">5</text></g>
+  </g>
+</g>
+<g id="material-annotations">
+  <path class="leader" d="M30 57 H111 L152 74 M71 281 H225 L271 216 M427 98 H541 L586 224 M712 272 H700 L620 382"/>
+  <g fill="#606060"><circle cx="152" cy="74" r="1.9"/><circle cx="271" cy="216" r="1.9"/><circle cx="586" cy="224" r="1.9"/><circle cx="620" cy="382" r="1.9"/></g>
+  <text class="label" x="30" y="28">Sealed quartz<tspan x="30" dy="20"> capsule</tspan></text>
+  <text class="label material" x="71" y="272">Zr-2.5Nb donor</text>
+  <text class="label" x="427" y="88">Shared atmosphere</text>
+  <text class="label material" x="712" y="262">Y getter (chunks)</text>
+</g>
+<g id="process-legend">
+  <path d="M34 504H866" stroke="#c9c9c9" stroke-width="1"/>
+  <g transform="translate(48 526)"><g class="step"><circle r="10"/><text y="4.4">1</text></g><text class="key" x="17" y="5">H in solid solution</text></g>
+  <g transform="translate(285 526)"><g class="step"><circle r="10"/><text y="4.4">2</text></g><text class="key" x="17" y="5">H diffusion and H₂ desorption</text></g>
+  <g transform="translate(603 526)"><g class="step"><circle r="10"/><text y="4.4">3</text></g><text class="key" x="17" y="5">Proposed gas-phase H₂ transfer</text></g>
+  <g transform="translate(48 557)"><g class="step"><circle r="10"/><text y="4.4">4</text></g><text class="key" x="17" y="5">H₂ dissociation at Y surface</text></g>
+  <g transform="translate(365 557)"><g class="step"><circle r="10"/><text y="4.4">5</text></g><text class="key" x="17" y="5">H uptake into Y</text></g>
+  <g id="hydrogen-key" transform="translate(606 557)">
+    <use xlink:href="#H" x="0" y="0"/><text class="key" x="13" y="5">Atomic H</text>
+    <use xlink:href="#H2" x="124" y="0"/><text class="key" x="146" y="5">Molecular H₂</text>
+  </g>
+</g>
+</svg>

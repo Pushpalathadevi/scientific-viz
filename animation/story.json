@@ -1,0 +1,9 @@
+[
+ [0,10,"Hydrogen transfer between two metals","A sealed quartz capsule","Can hydrogen move between metals without metallurgical bonding?","A zirconium alloy and yttrium share a sealed quartz capsule. The metals are physically separate."],
+ [10,23,"Hydrogen in solid solution","Zr-2.5Nb donor · schematic cutaway","Some hydrogen is dissolved inside the zirconium alloy. It can occupy spaces between metal atoms.","These markers show mobile hydrogen. They represent only part of the total hydrogen in the specimen."],
+ [23,36,"H diffusion toward the surface","Zr-2.5Nb donor · conceptual atomic motion","Heating allows dissolved hydrogen to hop between sites in the metal.","Some hydrogen can reach the surface. The illustrated paths and speeds are schematic."],
+ [36,48,"Proposed H₂ desorption","Zr-2.5Nb donor · surface detail","At the surface, two hydrogen atoms are proposed to combine into a molecule, H₂.","The molecule may then leave the metal and enter the gas in the capsule."],
+ [48,60,"Proposed H₂ transfer","Shared atmosphere inside the sealed capsule","Molecular hydrogen may cross the shared gas space between the two solids.","The arrow shows the proposed net direction. The gas phase was not directly observed."],
+ [60,72,"Proposed H₂ dissociation at Y","Y getter · surface detail","At yttrium, an arriving hydrogen molecule may split into two hydrogen atoms.","This surface reaction is proposed. It was not directly observed in the experiments."],
+ [72,90,"Hydrogen uptake into Y","Y getter · schematic cutaway","Hydrogen can enter the yttrium. Experiments show hydrogen depletion in the zirconium alloy and uptake in yttrium.","The proposed gas pathway explains how hydrogen could move between physically separate metals."]
+]
